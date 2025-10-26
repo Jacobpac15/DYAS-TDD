@@ -1,0 +1,12 @@
+# Archivos y carpetas generados por Maven
+target/
+*.log
+
+# Archivos de configuración de IDEs
+.idea/
+*.iml
+.vscode/
+
+# Archivos temporales
+*.class
+*.tmp
